@@ -1,4 +1,4 @@
-# LPC2148 Digital Clock, Alarm & Temperature Monitoring System
+# EnviroTime (LPC2148 Digital Clock, Alarm & Temperature Monitoring System)
 
 **Author:** Rishi  
 **Platform:** LPC2148 ARM7  
